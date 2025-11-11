@@ -48,7 +48,7 @@ def main():
     today = datetime.today().strftime('%d %b %y - %H:%M') # Using %b for abbreviated month name (e.g., Jul)
     separator = '\n---\n'
     header = f"{separator}## {today}"
-    content_to_append = f"\n{header}\n{my_note}\n"
+    content_to_append = f"\n{header}\n{my_note}"
 
     # 4. Append the formatted note to the file.
     try:

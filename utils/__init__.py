@@ -41,7 +41,7 @@ def run_termux_command(command: list) -> dict:
             capture_output=True,
             text=True,
             check=False,
-            timeout=3 * 60 #3 minutes
+            timeout= 60 * 15 #15 minutes
         )
         if result.returncode == 0:
             return {
